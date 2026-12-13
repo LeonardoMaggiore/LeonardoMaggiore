@@ -2,9 +2,7 @@
 
 I am a PhD researcher in cosmology at the Institute for Astronomy, University of Edinburgh, and a full member of the ESA Euclid Consortium.
 
-I use weak gravitational lensing, galaxy clustering and the cosmic microwave background (CMB) to test extensions of **ΛCDM**, with a focus on **massive neutrinos** and **dynamical dark energy**.
-
-I work on primary cosmology analyses for **Euclid DR1 and DR2** and on cross-correlations between space- and ground-based Stage III and IV surveys.
+I use weak gravitational lensing, galaxy clustering and the cosmic microwave background (CMB) to test extensions of **ΛCDM**, with a focus on **massive neutrinos** and **dynamical dark energy**. I work on primary cosmology analyses for **Euclid DR1 and DR2** and on cross-correlations between space- and ground-based Stage III and IV surveys.
 
 ## Neutrino mass and dark energy
 
@@ -25,9 +23,7 @@ I developed **[PyTwinPeaks](https://github.com/LeonardoMaggiore/PyTwinPeaks)**, 
 
 In [Maggiore et al. (2025), A&A 701, A55](https://doi.org/10.1051/0004-6361/202554968), we used ray tracing through simulated light cones to construct convergence maps under Euclid-like survey conditions. We found that **modified gravity** in *f(R)* models deepens the stacked tangential shear profiles, while massive neutrinos make them shallower.
 
-In a preliminary comparison with another 2D void finder, PyTwinPeaks produced deeper, less noisy tangential shear profiles.
-
-I’m now using **weak-lensing tomography** to study how void abundances and shear profiles vary with source redshift.
+In a preliminary comparison with another 2D void finder, PyTwinPeaks produced deeper, less noisy tangential shear profiles. I’m now using **weak-lensing tomography** to study how void abundances and shear profiles vary with source redshift.
 
 [Source code](https://github.com/LeonardoMaggiore/PyTwinPeaks) · [Example notebook](https://github.com/LeonardoMaggiore/PyTwinPeaks/blob/v1.0.0/notebooks/Tunnel_void_finder.ipynb) · [v1.0.0 on Zenodo](https://doi.org/10.5281/zenodo.25162135) · [Paper on arXiv](https://arxiv.org/abs/2504.02041)
 
