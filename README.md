@@ -21,7 +21,7 @@ I also include primary CMB anisotropies, baryon acoustic oscillations and Type I
 
 I developed **[PyTwinPeaks](https://github.com/LeonardoMaggiore/PyTwinPeaks)**, an open-source Python pipeline for finding **2D tunnel voids** in weak-lensing maps. It identifies projected matter underdensities directly in the signal-to-noise field of convergence maps. It measures the angular radius of each void, computes the void size function and stacks the tangential shear around the selected centres.
 
-In [Maggiore et al. (2025), A&A 701, A55](https://doi.org/10.1051/0004-6361/202554968), we used ray tracing through simulated light cones to construct convergence maps under Euclid-like survey conditions. We found that **modified gravity** in *f(R)* models deepens the stacked tangential shear profiles, while massive neutrinos make them shallower.
+In [Maggiore et al. (2025), A&A 701, A55](https://doi.org/10.1051/0004-6361/202554968), we used ray tracing through DUSTGRAIN-pathfinder light cones ([Giocoli et al. 2018](https://doi.org/10.1093/mnras/sty2465)) to construct convergence maps under Euclid-like survey conditions. We found that **modified gravity** in *f(R)* models deepens the stacked tangential shear profiles, while massive neutrinos make them shallower.
 
 In a preliminary comparison with another 2D void finder, PyTwinPeaks produced deeper, less noisy tangential shear profiles. I’m now using **weak-lensing tomography** to study how void abundances and shear profiles vary with source redshift.
 
