@@ -23,7 +23,7 @@ I developed **[PyTwinPeaks](https://github.com/LeonardoMaggiore/PyTwinPeaks)**, 
 
 In [Maggiore et al. (2025), A&A 701, A55](https://doi.org/10.1051/0004-6361/202554968), we used ray tracing through DUSTGRAIN-pathfinder light cones ([Giocoli et al. 2018](https://doi.org/10.1093/mnras/sty2465)) to construct convergence maps under Euclid-like survey conditions. We found that **modified gravity** in *f(R)* models deepens the stacked tangential shear profiles, while massive neutrinos make them shallower.
 
-In a preliminary comparison with another 2D void finder, PyTwinPeaks produced deeper, less noisy tangential shear profiles. I’m now using **weak-lensing tomography** to study how void abundances and shear profiles vary with source redshift.
+I’m now using **weak-lensing tomography** to study how void abundances and shear profiles vary with source redshift.
 
 [Source code](https://github.com/LeonardoMaggiore/PyTwinPeaks) · [Example notebook](https://github.com/LeonardoMaggiore/PyTwinPeaks/blob/v1.0.0/notebooks/Tunnel_void_finder.ipynb) · [v1.0.0 on Zenodo](https://doi.org/10.5281/zenodo.25162135) · [Paper on arXiv](https://arxiv.org/abs/2504.02041)
 
